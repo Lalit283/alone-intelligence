@@ -490,7 +490,7 @@ export default function AloneIntelligence() {
                   Free 30-min strategy call. No obligations. We'll map out exactly what AI can do for your business right now.
                 </p>
                 <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
-                  <a href="https://cal.com" target="_blank" rel="noreferrer" style={{
+                  <a href="https://cal.com/lalit-alone-8ikci0/30min" target="_blank" rel="noreferrer" style={{
                     background: "#00C8FF", color: "#050510", padding: "14px 28px", borderRadius: 10,
                     fontWeight: 800, fontSize: 14, textDecoration: "none",
                     fontFamily: "'Rajdhani', sans-serif", letterSpacing: 1,
